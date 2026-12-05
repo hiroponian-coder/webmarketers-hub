@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import { Noto_Sans_JP } from 'next/font/google';
 import './globals.css';
+import DemoBanner from '@/components/DemoBanner';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 
@@ -25,6 +26,7 @@ export default function RootLayout({
         <Header />
         <main>{children}</main>
         <Footer />
+        <DemoBanner />
       </body>
     </html>
   );
